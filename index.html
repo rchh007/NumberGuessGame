@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-card">
+      <div class="card-glow"></div>
+      <div class="card-header">
+        <p class="eyebrow">Fun challenge</p>
+        <h1>Number Guessing Game</h1>
+        <p class="subtitle">
+          I am thinking of a number between <strong>1 and 100</strong>. You have
+          <strong>7 attempts</strong> to guess it.
+        </p>
+      </div>
+
+      <form id="guess-form" class="guess-form">
+        <label for="guess-input">Enter your guess</label>
+        <input id="guess-input" type="number" min="1" max="100" required />
+        <button type="submit">Guess</button>
+      </form>
+
+      <button id="reset-btn" class="reset-btn" type="button">Start New Game</button>
+
+      <div id="feedback" class="feedback" aria-live="polite">
+        Take your first guess!
+      </div>
+
+      <div class="stats">
+        <p>Attempts: <span id="attempts">0</span>/7</p>
+        <p>Previous guesses: <span id="guesses">None</span></p>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
